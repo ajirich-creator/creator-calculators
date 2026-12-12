@@ -32,6 +32,7 @@ details{border:1px solid var(--line);border-radius:14px;padding:15px 18px;margin
 .flagship{margin:38px 0;border:1px solid #99f6e4;background:#f0fdfa;border-radius:20px;padding:24px}
 footer{color:var(--muted);border-top:1px solid var(--line);margin-top:44px;padding-top:22px;padding-bottom:34px;font-size:.94rem}
 @media(max-width:760px){.calc,.grid,.related{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.locked{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}nav a{margin:0 14px 0 0}th,td{padding:8px;font-size:.92rem}}
+.calc .locked-wrap{grid-column:1/-1;border-top:1px solid var(--line);padding-top:2px}.calc .locked-wrap h2{margin-top:14px}
 .quick-answer{background:#eef6f5;border-left:5px solid var(--accent2);border-radius:12px;padding:14px 18px;max-width:900px;margin:16px 0 4px}.quick-answer strong{color:var(--ink)}
 </style>
 </head>
@@ -48,16 +49,16 @@ footer{color:var(--muted);border-top:1px solid var(--line);margin-top:44px;paddi
 <form data-calculator="funnel" novalidate><div class="fields"><div class="field"><label for="views">Video views</label><input id="views" name="views" type="number" inputmode="decimal" min="0" step="1" value="36000"><small>Start with a realistic view count for one video or campaign.</small></div><div class="field"><label for="ctr">Product click-through rate (%)</label><input id="ctr" name="ctr" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="1.8"><small>Product clicks divided by views, multiplied by 100.</small></div><div class="field"><label for="conversion">Click-to-order conversion (%)</label><input id="conversion" name="conversion" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="4.1"><small>Orders divided by product clicks, multiplied by 100.</small></div><div class="field"><label for="price">Product price (USD)</label><input id="price" name="price" type="number" inputmode="decimal" min="0" step="0.01" value="24.99"><small>Example: serum or barrier cream.</small></div></div></form>
 <p>Defaults use a $24.99 serum, barrier cream, or gentle exfoliating toner. Replace them with your own product and video data.</p></div>
 <div class="results" aria-live="polite"><div class="result primary-result"><span>Estimated orders</span><strong data-result="orders">26.6</strong></div><div class="result"><span>Estimated product clicks</span><strong data-result="clicks">648</strong></div><div class="result"><span>Estimated gross product revenue</span><strong data-result="revenue">$663.93</strong></div><div class="note" data-result="summary">Your estimate updates as you type.</div></div>
-</section>
-<section aria-labelledby="locked-heading">
+<div class="locked-wrap" aria-labelledby="locked-heading">
 <h2 id="locked-heading">Which Pro metrics help you decide next?</h2>
 <p>The free calculator gives you the core number. The Pro planning metrics help you decide what to film next, how much traffic you need, and which hook deserves another test.</p>
 <div class="locked"><div class="locked-card"><span class="pro">PRO</span><h3>Revenue per 1,000 views</h3><div class="blur" aria-hidden="true">$000.00</div><p>Unlock the planning view inside the full system.</p></div><div class="locked-card"><span class="pro">PRO</span><h3>Break-even CTR for your goal</h3><div class="blur" aria-hidden="true">$000.00</div><p>Unlock the planning view inside the full system.</p></div><div class="locked-card"><span class="pro">PRO</span><h3>30-day sales forecast</h3><div class="blur" aria-hidden="true">$000.00</div><p>Unlock the planning view inside the full system.</p></div></div>
 <div class="cta-row">
-<a class="btn btn-primary" href="https://ajirich.gumroad.com/l/faceless-tiktok-shop-affiliate-videos?utm_source=views-to-sales-estimator-for-skincare-brands&amp;utm_medium=micro_site&amp;utm_campaign=s3_cluster_01_faceless_tiktok_shop&amp;utm_content=locked_metric_cta" rel="noopener">Get Faceless TikTok Shop Affiliate Video System — $19.99</a>
-<a class="btn btn-secondary" href="https://ajirich.gumroad.com/l/free-faceless-tiktok-prompts?utm_source=views-to-sales-estimator-for-skincare-brands&amp;utm_medium=micro_site&amp;utm_campaign=s3_cluster_01_faceless_tiktok_shop&amp;utm_content=free_sample_cta" rel="noopener">Start free: 10 Faceless TikTok Shop Master Prompts ($0+)</a>
+<a class="btn btn-primary" href="https://ajirich.gumroad.com/l/faceless-tiktok-shop-affiliate-videos?utm_source=views_to_sales_estimator_for_skincare_brands&amp;utm_medium=micro_site&amp;utm_campaign=s3_cluster_01_faceless_tiktok_shop&amp;utm_content=locked_metric_cta" rel="noopener">Get Faceless TikTok Shop Affiliate Video System — $19.99</a>
+<a class="btn btn-secondary" href="https://ajirich.gumroad.com/l/free-faceless-tiktok-prompts?utm_source=views_to_sales_estimator_for_skincare_brands&amp;utm_medium=micro_site&amp;utm_campaign=s3_cluster_01_faceless_tiktok_shop&amp;utm_content=free_sample_cta" rel="noopener">Start free: 10 Faceless TikTok Shop Master Prompts ($0+)</a>
 </div>
 <p>Built for creators who want a repeatable faceless video workflow, not a one-off viral guess.</p>
+</div>
 </section>
 <section aria-labelledby="how-heading">
 <h2 id="how-heading">How are views converted into estimated orders?</h2>
@@ -75,7 +76,7 @@ footer{color:var(--muted);border-top:1px solid var(--line);margin-top:44px;paddi
 <p class="eyebrow">For creators building the full system</p>
 <h2 id="flagship-heading" style="margin-top:6px">ALL-ACCESS MASTER BUNDLE — $56.97</h2>
 <p>Want the broader creator toolkit around your faceless TikTok Shop workflow? The ALL-ACCESS MASTER BUNDLE collects the core systems in one place.</p>
-<a class="btn btn-secondary" href="https://ajirich.gumroad.com/l/ai-creator-business-bundle?utm_source=views-to-sales-estimator-for-skincare-brands&amp;utm_medium=micro_site&amp;utm_campaign=s3_cluster_01_faceless_tiktok_shop&amp;utm_content=flagship_upsell" rel="noopener">View the ALL-ACCESS MASTER BUNDLE — $56.97</a>
+<a class="btn btn-secondary" href="https://ajirich.gumroad.com/l/ai-creator-business-bundle?utm_source=views_to_sales_estimator_for_skincare_brands&amp;utm_medium=micro_site&amp;utm_campaign=s3_cluster_01_faceless_tiktok_shop&amp;utm_content=flagship_upsell" rel="noopener">View the ALL-ACCESS MASTER BUNDLE — $56.97</a>
 </aside>
 <section id="related" aria-labelledby="related-heading"><h2 id="related-heading">Which related calculator should you try next?</h2><div class="related"><a href="../affiliate-commission-calculator-for-skincare-brands/">Affiliate Commission Calculator for Skincare Brands</a><a href="../cp1k-earnings-calculator-for-skincare-brands/">CP1K Earnings Calculator for Skincare Brands</a><a href="../hook-click-through-estimator-for-skincare-brands/">Hook Click-Through Estimator for Skincare Brands</a><a href="../views-to-sales-estimator-for-home-gadget-sellers/">Views to Sales Estimator for Home Gadget Sellers</a></div></section>
 </main>
