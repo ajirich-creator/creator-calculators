@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mrzin-richest.github.io/creator-calculators/sitemap.xml
