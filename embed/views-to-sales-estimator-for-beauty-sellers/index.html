@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Views to Sales Estimator for Beauty Sellers — Embeddable Free Calculator</title>
+<meta name="description" content="Embeddable version of the free Views to Sales Estimator for Beauty Sellers. Estimates only, not a guarantee.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://mrzin-richest.github.io/creator-calculators/views-to-sales-estimator-for-beauty-sellers/">
+<style>
+:root{--ink:#172033;--muted:#526078;--line:#d9e1ee;--soft:#f4f7fc;--accent:#6d28d9;--accent2:#0f766e;--warn:#fff7ed}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+a{color:var(--accent)}header,main,footer{max-width:1120px;margin:auto;padding-left:20px;padding-right:20px}
+header{padding-top:18px;padding-bottom:8px;display:flex;justify-content:space-between;gap:16px;align-items:center}.brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--accent)}
+nav a{margin-left:16px;font-size:.95rem}h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.05;margin:18px 0 12px;max-width:900px}h2{font-size:1.55rem;margin:38px 0 12px}h3{margin:0 0 8px}
+.lede{font-size:1.13rem;color:var(--muted);max-width:820px}.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:800;color:var(--accent2)}
+.calc{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;background:var(--soft);border:1px solid var(--line);border-radius:22px;padding:24px;margin:26px 0;box-shadow:0 14px 36px rgba(23,32,51,.07)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field label{display:block;font-weight:700;margin-bottom:6px}.field small{display:block;color:var(--muted);margin-top:5px}
+input{width:100%;padding:13px 14px;border:1px solid #aebbd0;border-radius:12px;font-size:1.05rem;background:#fff;color:var(--ink)}input:focus{outline:3px solid #ddd6fe;border-color:var(--accent)}
+.results{display:grid;gap:12px}.result{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}.result strong{display:block;font-size:1.65rem;line-height:1.15}.result span{color:var(--muted)}
+.primary-result{border-color:#c4b5fd;background:#faf5ff}.note{background:var(--warn);border:1px solid #fed7aa;border-radius:16px;padding:16px}
+.locked{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}.locked-card{border:1px dashed #a78bfa;background:#faf5ff;border-radius:16px;padding:16px}.pro{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:2px 9px;font-size:.75rem;font-weight:800;letter-spacing:.06em}.blur{filter:blur(5px);user-select:none;font-weight:800;font-size:1.35rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}.btn{display:inline-block;text-decoration:none;font-weight:800;border-radius:999px;padding:13px 20px;border:2px solid var(--accent)}.btn-primary{background:var(--accent);color:#fff}.btn-secondary{background:#fff;color:var(--accent)}.btn:focus{outline:3px solid #ddd6fe}
+table{width:100%;border-collapse:collapse;margin:14px 0 8px}caption{text-align:left;font-weight:800;margin-bottom:8px}th,td{border:1px solid var(--line);padding:11px;text-align:right}th:first-child,td:first-child{text-align:left}thead{background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{border:1px solid var(--line);border-radius:18px;padding:20px;background:#fff}.card ul{margin-bottom:0}
+details{border:1px solid var(--line);border-radius:14px;padding:15px 18px;margin:10px 0}summary{font-weight:800;cursor:pointer}
+.related{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.related a{border:1px solid var(--line);border-radius:14px;padding:15px;text-decoration:none;font-weight:700;background:var(--soft)}
+.flagship{margin:38px 0;border:1px solid #99f6e4;background:#f0fdfa;border-radius:20px;padding:24px}
+footer{color:var(--muted);border-top:1px solid var(--line);margin-top:44px;padding-top:22px;padding-bottom:34px;font-size:.94rem}
+@media(max-width:760px){.calc,.grid,.related{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.locked{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}nav a{margin:0 14px 0 0}th,td{padding:8px;font-size:.92rem}}
+.calc .locked-wrap{grid-column:1/-1;border-top:1px solid var(--line);padding-top:2px}.calc .locked-wrap h2{margin-top:14px}
+.quick-answer{background:#eef6f5;border-left:5px solid var(--accent2);border-radius:12px;padding:14px 18px;max-width:900px;margin:16px 0 4px}.quick-answer strong{color:var(--ink)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0}.steps li{background:#fff;border-radius:12px;padding:8px}.shb{cursor:pointer;font:inherit;background:var(--accent2);color:#fff;flex:1}.cpb{cursor:pointer;font:inherit;flex:1}.scta{position:fixed;left:8px;right:8px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:9;display:none;gap:6px;background:#172033;border:2px solid #f59e0b;border-radius:14px;padding:8px}.scta.show{display:flex}.scta a{flex:1;font-weight:800;border-radius:99px;min-height:44px;display:flex;align-items:center;justify-content:center;text-decoration:none}.sf{background:#fff;color:var(--accent)}.sp{background:#f59e0b;color:#172033}.sx{background:none;border:0;color:#fff;font-size:1.2em;min-width:44px;cursor:pointer}body.hs{padding-bottom:78px}@media(max-width:760px){.steps{grid-template-columns:1fr}}
+body{margin:0;padding:12px;background:#fff}.wrap{max-width:760px;margin:0 auto}h1{font-size:1.35rem;margin:0 0 10px}.credit{font-size:.85rem;color:#526078;margin-top:12px}.credit a{color:#5b3df5;font-weight:600}
+</style>
+</head>
+<body>
+<main class="wrap">
+<h1>Views to Sales Estimator for Beauty Sellers</h1>
+<section class="calc" aria-labelledby="calculator-heading">
+<div><p class="eyebrow">Free calculator</p><h2 id="calculator-heading" style="margin-top:4px">How many orders could these views produce?</h2>
+<form data-calculator="funnel" novalidate><div class="fields"><div class="field"><label for="views">Video views</label><input id="views" name="views" type="number" inputmode="decimal" min="0" step="1" value="48000"><small>Start with a realistic view count for one video or campaign.</small></div><div class="field"><label for="ctr">Product click-through rate (%)</label><input id="ctr" name="ctr" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="2.4"><small>Product clicks divided by views, multiplied by 100.</small></div><div class="field"><label for="conversion">Click-to-order conversion (%)</label><input id="conversion" name="conversion" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="3.2"><small>Orders divided by product clicks, multiplied by 100.</small></div><div class="field"><label for="price">Product price (USD)</label><input id="price" name="price" type="number" inputmode="decimal" min="0" step="0.01" value="14.99"><small>Example: lip tint or cushion compact.</small></div></div></form>
+<p>Defaults use a $14.99 lip tint, cushion compact, or makeup-remover balm. Replace them with your own product and video data.</p></div>
+<div class="results" aria-live="polite"><div class="result primary-result"><span>Estimated orders</span><strong data-result="orders">36.9</strong></div><div class="result"><span>Estimated product clicks</span><strong data-result="clicks">1,152</strong></div><div class="result"><span>Estimated gross product revenue</span><strong data-result="revenue">$552.59</strong></div><div class="note" data-result="summary">Your estimate updates as you type.</div></div></section>
+<div class="cta-row">
+<a class="btn btn-primary" href="https://ajirich.gumroad.com/l/faceless-tiktok-shop-affiliate-videos?utm_source=views_to_sales_estimator_for_beauty_sellers&amp;utm_medium=embed&amp;utm_campaign=s3_embed&amp;utm_content=embed_cta" rel="noopener" target="_blank" data-cta="embed_cta">Get Faceless TikTok Shop Affiliate Video System — $19.99</a>
+<a class="btn btn-secondary" href="https://ajirich.gumroad.com/l/free-faceless-tiktok-prompts?utm_source=views_to_sales_estimator_for_beauty_sellers&amp;utm_medium=embed&amp;utm_campaign=s3_embed&amp;utm_content=embed_free_cta" rel="noopener" target="_blank" data-cta="embed_free_cta">Start free: 10 Faceless TikTok Shop Master Prompts ($0+)</a>
+</div>
+<p class="credit">Free calculator by <a href="https://mrzin-richest.github.io/creator-calculators/views-to-sales-estimator-for-beauty-sellers/" target="_blank" rel="noopener">Creator Calculators</a> — estimates are educational planning aids, not income guarantees. <a href="https://mrzin-richest.github.io/creator-calculators/embed-this-calculator/" target="_blank" rel="noopener">Embed this calculator on your site</a>.</p>
+</main>
+<script>
+(function(){
+  var form=document.querySelector('[data-calculator]');
+  if(!form)return;
+  var kind=form.getAttribute('data-calculator');
+  function val(id,max){
+    var el=document.getElementById(id);
+    var n=el?parseFloat(el.value):0;
+    if(!isFinite(n)||n<0)n=0;
+    if(typeof max==='number'&&n>max)n=max;
+    return n;
+  }
+  function set(key,text){
+    var el=document.querySelector('[data-result="'+key+'"]');
+    if(el)el.textContent=text;
+  }
+  function money(n){return '$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+  function number(n,d){return n.toLocaleString('en-US',{minimumFractionDigits:d||0,maximumFractionDigits:d||0});}
+  function percent(n){return number(n,2)+'%';}
+  function calculate(){
+    if(kind==='affiliate'){
+      var price=val('price'),rate=val('commission',100),units=val('units'),views=val('views');
+      var perSale=price*rate/100,total=perSale*units,cp1k=views>0?total/views*1000:0;
+      set('per_sale',money(perSale));set('total',money(total));set('cp1k',money(cp1k));
+      set('summary','At '+percent(rate)+' commission, '+number(units)+' settled units would generate about '+money(total)+' before refunds or adjustments.');
+    }else if(kind==='cp1k'){
+      var p=val('price'),r=val('commission',100),v=val('views'),conv=val('conversion',100);
+      var orders=v*conv/100,per=p*r/100,total2=orders*per,cp=v>0?total2/v*1000:0;
+      set('cp1k',money(cp));set('orders',number(orders,1));set('per_sale',money(per));set('total',money(total2));
+      set('summary','That is about '+money(cp)+' in gross commission for every 1,000 views at the current conversion rate.');
+    }else if(kind==='funnel'){
+      var views2=val('views'),ctr=val('ctr',100),cvr=val('conversion',100),price2=val('price');
+      var clicks=views2*ctr/100,orders2=clicks*cvr/100,revenue=orders2*price2;
+      set('clicks',number(clicks));set('orders',number(orders2,1));set('revenue',money(revenue));
+      set('summary','The funnel turns '+number(views2)+' views into about '+number(clicks)+' product clicks and '+number(orders2,1)+' orders.');
+    }else if(kind==='engagement'){
+      var impressions=val('impressions'),clicks2=val('clicks'),target=val('target_ctr',100);
+      var actual=impressions>0?clicks2/impressions*100:0;
+      var needed=Math.max(0,Math.ceil(impressions*target/100-clicks2));
+      var gap=actual-target;
+      set('actual_ctr',percent(actual));set('gap',(gap>0?'+':'')+number(gap,2)+' pts');set('additional_clicks',number(needed));
+      set('summary',needed>0?'You need about '+number(needed)+' more product clicks at this impression level to reach '+percent(target)+'.':'This hook is already at or above the '+percent(target)+' target.');
+    }
+  }
+  form.addEventListener('input',calculate);
+  calculate();
+})();
+</script>
+<!-- s3-cta-tracking --><script>(function(){document.addEventListener('click',function(e){var el=e.target.closest?e.target.closest('[data-cta]'):null;if(!el)return;var d={event:'s3_cta_click',cta:el.getAttribute('data-cta'),page:location.pathname,href:el.href||''};(window.dataLayer=window.dataLayer||[]).push(d);(window.__s3CtaEvents=window.__s3CtaEvents||[]).push(d);try{document.dispatchEvent(new CustomEvent('s3_cta_click',{detail:d}))}catch(_){}},true)})();</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a8c13426219f44419a944cd4334f73ec"}'></script><!-- End Cloudflare Web Analytics -->
+</body></html>
